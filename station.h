@@ -2,7 +2,6 @@
 #define LAB1_STATION_H
 #include <string>
 
-#include "Array.h"
 
 class station {
     public:
